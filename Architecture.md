@@ -1,5 +1,5 @@
 # Architecture
-Here is how the application is cut is components and how they are interacting.
+Here is how the application is splitted in components and how they are interacting.
 
 ## General workflow
 1. The user modelize the world connected to its board using the modelisation tool on RaspInLoop website.
