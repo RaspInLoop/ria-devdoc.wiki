@@ -11,6 +11,8 @@ Currently several types of information have to be stored:
 Storage services should expose a graphQL endpoint.
 Here is the schema for the model storage: [model.graphqls](https://github.com/RaspInLoop/ria-model-storage-service/blob/master/src/main/resources/org.raspinloop.web.riamodelstorageservice/model.graphqls)
 
+More detailed specifications could be found here: [ria-model-storage-service](Implementation-Services-model-storage-service)
+
 **Note:** Static documentation should be generated  from graphqls files 
 ## Implementation
 Currently only the model storage is implemented and can be found here: [ria-model-storage-service](https://github.com/RaspInLoop/ria-model-storage-service)
