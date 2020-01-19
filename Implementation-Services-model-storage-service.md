@@ -1,4 +1,4 @@
-   # ria-model-storage-service
+# ria-model-storage-service
 code: [ria-model-storage-service](https://github.com/RaspInLoop/ria-model-storage-service)
 
 This service allow addition/update and query model related information:
