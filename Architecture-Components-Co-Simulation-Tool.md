@@ -47,4 +47,6 @@ see some POC done for the first project: https://github.com/RaspInLoop/RaspInLoo
 and 
 http://peter-hoffmann.com/2012/python-simple-queue-redis-queue.html
 
+FMUs are get via http on simulation control & result (or other) server.
+
 ## Further Idea
