@@ -44,9 +44,7 @@ Payload:
 
 ## Implementation
 see some POC done for the first project: https://github.com/RaspInLoop/RaspInLoop/wiki/using-FMPy
-## Further Idea
-## Implementation
-see some POC done for the first project: https://github.com/RaspInLoop/RaspInLoop/wiki/using-FMPy
+and 
 http://peter-hoffmann.com/2012/python-simple-queue-redis-queue.html
 
 ## Further Idea
