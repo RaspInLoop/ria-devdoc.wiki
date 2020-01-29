@@ -38,8 +38,12 @@ Payload:
                 </SystemStructureDescription>",
         "stop-time": 300,
         "step-size": 1,
-        "plot-data-endpoint": "127.0.01:4567",
-        "simulation-data-endpoint": "simulationcontrolresult.raspinloop.org:1234"
+        "fmu-environment": [
+            "Raspberry_HOST": "IP.OR.FQDN",
+            "Raspberry_PORT": 4567,
+            "simulation-data_HOST": "simulationcontrolresult.raspinloop.org",
+            "simulation-data_PORT": 1234 
+        ]        
     }
 
 ## Implementation
