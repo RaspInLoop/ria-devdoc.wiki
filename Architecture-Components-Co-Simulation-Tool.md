@@ -39,10 +39,14 @@ Payload:
         "stop-time": 300,
         "step-size": 1,
         "fmu-environment": {
-            "Raspberry_HOST": "IP.OR.FQDN",
-            "Raspberry_PORT": 4567,
-            "simulation-data_HOST": "simulationcontrolresult.raspinloop.org",
-            "simulation-data_PORT": 1234 
+            "Raspberry": {
+                  "host": "IP.OR.FQDN",
+                  "port": 4567
+             },
+            "simulation-data": {
+                   "host": "simulationcontrolresult.raspinloop.org",
+                   "port": 1234
+            }
         }        
     }
 
